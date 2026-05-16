@@ -1,0 +1,583 @@
+[
+    {
+        "id": "2e5f925fb936ad03",
+        "type": "tab",
+        "label": "Flow 1",
+        "disabled": false,
+        "info": "",
+        "env": []
+    },
+    {
+        "id": "996429cb875bb138",
+        "type": "ui-base",
+        "name": "Karelia ICT Lab Info Screen",
+        "path": "/dashboard",
+        "appIcon": "",
+        "includeClientData": true,
+        "acceptsClientConfig": [
+            "ui-notification",
+            "ui-control"
+        ],
+        "showPathInSidebar": true,
+        "headerContent": "dashboard",
+        "navigationStyle": "default",
+        "titleBarStyle": "default",
+        "showReconnectNotification": true,
+        "notificationDisplayTime": 1,
+        "showDisconnectNotification": true,
+        "allowInstall": false
+    },
+    {
+        "id": "5f9cf59536514b18",
+        "type": "mqtt-broker",
+        "name": "hivemq",
+        "broker": "broker.hivemq.com",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "0be88dcdbdb623fd",
+        "type": "mqtt-broker",
+        "name": "Data Center Mosquitto TLS",
+        "broker": "10.31.61.14",
+        "port": "8883",
+        "tls": "",
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": true,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "b1",
+        "type": "mqtt-broker",
+        "name": "Local Pi Broker",
+        "broker": "localhost",
+        "port": "1883",
+        "clientid": "NodeRED_Client",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": "4",
+        "keepalive": "60",
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "616b9861c07d5cdf",
+        "type": "mqtt-broker",
+        "name": "",
+        "broker": "broker.hivemq.com",
+        "port": 1883,
+        "clientid": "",
+        "autoConnect": true,
+        "usetls": false,
+        "protocolVersion": 4,
+        "keepalive": 60,
+        "cleansession": true,
+        "autoUnsubscribe": true,
+        "birthTopic": "",
+        "birthQos": "0",
+        "birthRetain": "false",
+        "birthPayload": "",
+        "birthMsg": {},
+        "closeTopic": "",
+        "closeQos": "0",
+        "closeRetain": "false",
+        "closePayload": "",
+        "closeMsg": {},
+        "willTopic": "",
+        "willQos": "0",
+        "willRetain": "false",
+        "willPayload": "",
+        "willMsg": {},
+        "userProps": "",
+        "sessionExpiry": ""
+    },
+    {
+        "id": "b6ff8e2114720c5f",
+        "type": "ui_base",
+        "theme": {
+            "name": "theme-custom",
+            "lightTheme": {
+                "default": "#0094CE",
+                "baseColor": "#0094CE",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "darkTheme": {
+                "default": "#097479",
+                "baseColor": "#097479",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "edited": true,
+                "reset": false
+            },
+            "customTheme": {
+                "name": "Untitled Theme 1",
+                "default": "#4B7930",
+                "baseColor": "#0c038c",
+                "baseFont": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif",
+                "reset": false
+            },
+            "themeState": {
+                "base-color": {
+                    "default": "#4B7930",
+                    "value": "#0c038c",
+                    "edited": true
+                },
+                "page-titlebar-backgroundColor": {
+                    "value": "#0c038c",
+                    "edited": false
+                },
+                "page-backgroundColor": {
+                    "value": "#111111",
+                    "edited": false
+                },
+                "page-sidebar-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "group-textColor": {
+                    "value": "#1205d7",
+                    "edited": false
+                },
+                "group-borderColor": {
+                    "value": "#555555",
+                    "edited": false
+                },
+                "group-backgroundColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "widget-textColor": {
+                    "value": "#eeeeee",
+                    "edited": false
+                },
+                "widget-backgroundColor": {
+                    "value": "#0c038c",
+                    "edited": false
+                },
+                "widget-borderColor": {
+                    "value": "#333333",
+                    "edited": false
+                },
+                "base-font": {
+                    "value": "-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Oxygen-Sans,Ubuntu,Cantarell,Helvetica Neue,sans-serif"
+                }
+            },
+            "angularTheme": {
+                "primary": "indigo",
+                "accents": "blue",
+                "warn": "red",
+                "background": "grey",
+                "palette": "light"
+            }
+        },
+        "site": {
+            "name": "Node-RED Dashboard",
+            "hideToolbar": "false",
+            "allowSwipe": "false",
+            "lockMenu": "false",
+            "allowTempTheme": "true",
+            "dateFormat": "DD/MM/YYYY",
+            "sizes": {
+                "sx": 48,
+                "sy": 48,
+                "gx": 6,
+                "gy": 6,
+                "cx": 6,
+                "cy": 6,
+                "px": 0,
+                "py": 0
+            }
+        }
+    },
+    {
+        "id": "6ff9fba9e57f8884",
+        "type": "ui_tab",
+        "name": "ICT Lab 026a-g",
+        "icon": "dashboard",
+        "order": 1,
+        "disabled": false,
+        "hidden": false
+    },
+    {
+        "id": "cfe05af8bcaf15d2",
+        "type": "ui_group",
+        "name": "Status",
+        "tab": "6ff9fba9e57f8884",
+        "order": 1,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "50d20ccd8a1536d3",
+        "type": "ui_group",
+        "name": "Dashboard",
+        "tab": "",
+        "order": 2,
+        "disp": true,
+        "width": 6,
+        "collapse": false,
+        "className": ""
+    },
+    {
+        "id": "8e15cfa55912da19",
+        "type": "ui-theme",
+        "name": "Theme Name",
+        "colors": {
+            "surface": "#3cc36b",
+            "primary": "#f3f7d4",
+            "bgPage": "#036325",
+            "groupBg": "#f7f6f3",
+            "groupOutline": "#d3eb1e"
+        },
+        "sizes": {
+            "density": "comfortable",
+            "pagePadding": "12px",
+            "groupGap": "12px",
+            "groupBorderRadius": "4px",
+            "widgetGap": "12px"
+        }
+    },
+    {
+        "id": "bedeed8ccbedfcbc",
+        "type": "ui-page",
+        "name": "Smart Dashboard",
+        "ui": "996429cb875bb138",
+        "path": "/page",
+        "icon": "home",
+        "layout": "grid",
+        "theme": "8e15cfa55912da19",
+        "breakpoints": [
+            {
+                "name": "Default",
+                "px": "0",
+                "cols": "3"
+            },
+            {
+                "name": "Tablet",
+                "px": "576",
+                "cols": "6"
+            },
+            {
+                "name": "Small Desktop",
+                "px": "768",
+                "cols": "9"
+            },
+            {
+                "name": "Desktop",
+                "px": "1024",
+                "cols": "12"
+            },
+            {
+                "name": "Smart Screen",
+                "px": "1200",
+                "cols": "16"
+            }
+        ],
+        "order": 1,
+        "className": "",
+        "visible": true,
+        "disabled": false
+    },
+    {
+        "id": "48f69ee493dcaf97",
+        "type": "ui-group",
+        "name": "Main Screen",
+        "page": "bedeed8ccbedfcbc",
+        "width": "12",
+        "height": "8",
+        "order": 1,
+        "showTitle": true,
+        "className": "",
+        "visible": "true",
+        "disabled": "false",
+        "groupType": "default"
+    },
+    {
+        "id": "e0444d6e12a914af",
+        "type": "mqtt in",
+        "z": "2e5f925fb936ad03",
+        "name": "MQTT Input Node",
+        "topic": "smartcampus/env/wartsila/actuator/tv",
+        "qos": "2",
+        "datatype": "auto-detect",
+        "broker": "b1",
+        "nl": false,
+        "rap": true,
+        "rh": 0,
+        "inputs": 0,
+        "x": 130,
+        "y": 200,
+        "wires": [
+            [
+                "41da49b721606edb",
+                "965a166cc31a1bac",
+                "1f913f265a24f827"
+            ]
+        ]
+    },
+    {
+        "id": "965a166cc31a1bac",
+        "type": "debug",
+        "z": "2e5f925fb936ad03",
+        "name": "debug 1",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "payload",
+        "targetType": "msg",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 340,
+        "y": 120,
+        "wires": []
+    },
+    {
+        "id": "a3c5988e1e995ba8",
+        "type": "ui-chart",
+        "z": "2e5f925fb936ad03",
+        "group": "48f69ee493dcaf97",
+        "name": "",
+        "label": "State Timeline",
+        "order": 2,
+        "chartType": "scatter",
+        "category": "topic",
+        "categoryType": "msg",
+        "xAxisLabel": "time",
+        "xAxisProperty": "",
+        "xAxisPropertyType": "timestamp",
+        "xAxisType": "time",
+        "xAxisFormat": "",
+        "xAxisFormatType": "auto",
+        "xmin": "",
+        "xmax": "",
+        "yAxisLabel": "numeric",
+        "yAxisProperty": "payload",
+        "yAxisPropertyType": "msg",
+        "ymin": "",
+        "ymax": "",
+        "bins": 10,
+        "action": "append",
+        "stackSeries": false,
+        "pointShape": "circle",
+        "pointRadius": 4,
+        "showLegend": true,
+        "removeOlder": 1,
+        "removeOlderUnit": "3600",
+        "removeOlderPoints": "",
+        "colors": [
+            "#0095ff",
+            "#ff0000",
+            "#ff7f0e",
+            "#2ca02c",
+            "#a347e1",
+            "#d62728",
+            "#ff9896",
+            "#9467bd",
+            "#c5b0d5"
+        ],
+        "textColor": [
+            "#666666"
+        ],
+        "textColorDefault": true,
+        "gridColor": [
+            "#e5e5e5"
+        ],
+        "gridColorDefault": true,
+        "width": "5",
+        "height": "4",
+        "className": "",
+        "interpolation": "linear",
+        "x": 580,
+        "y": 280,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "1f913f265a24f827",
+        "type": "function",
+        "z": "2e5f925fb936ad03",
+        "name": "function 1",
+        "func": "let stateMap = {\n    \"SLEEP\": 0,\n    \"CALM\": 1,\n    \"INFO\": 2,\n    \"ALERT\": 3\n};\n\nif (!msg.payload || !msg.payload.state) return null;\n\n// set label for chart legend\nmsg.topic = msg.payload.state;\n\n// send number to chart\nmsg.payload = stateMap[msg.payload.state] || 0;\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 580,
+        "y": 200,
+        "wires": [
+            [
+                "a3c5988e1e995ba8"
+            ]
+        ]
+    },
+    {
+        "id": "41da49b721606edb",
+        "type": "ui-template",
+        "z": "2e5f925fb936ad03",
+        "group": "48f69ee493dcaf97",
+        "page": "",
+        "ui": "",
+        "name": "UI_template",
+        "order": 1,
+        "width": 0,
+        "height": 0,
+        "head": "",
+        "format": "<template>\n    <div :style=\"containerStyle\">\n\n        <!-- TOP BAR -->\n        <div class=\"topbar\">\n            <div>{{ time }}</div>\n            <div>🌡️ {{ temperature }}°C</div>\n        </div>\n\n        <!-- CENTER -->\n        <div class=\"center\" :style=\"centerStyle\">\n            {{ stateEmoji }} {{ state }}\n        </div>\n\n        <!-- BOTTOM -->\n        <div class=\"bottom\">\n            <div class=\"card\">💡 {{ light }}</div>\n            <div class=\"card\">🔊 {{ noise }}</div>\n            <div class=\"card\">🚶 {{ motion }}</div>\n        </div>\n\n    </div>\n</template>\n\n<script>\n    export default {\n    data() {\n        return {\n            state: \"Waiting...\",\n            light: \"--\",\n            noise: \"--\",\n            motion: \"--\",\n            temperature: \"--\",\n            time: \"--:--:--\",\n\n            infoTimeout: null\n        }\n    },\n\n    computed: {\n        containerStyle() {\n            let bg = \"gray\";\n            let textColor = \"white\";\n\n            if (this.state === \"SLEEP\") {\n                bg = \"black\";\n            }\n            else if (this.state === \"CALM\") {\n                bg = \"#001f3f\";\n            }\n            else if (this.state === \"INFO\") {\n                bg = \"#ffffff\";   // white background\n                textColor = \"black\"; // readable text\n            }\n            else if (this.state === \"ALERT\") {\n                bg = \"red\";\n            }\n\n            return {\n                height: \"100vh\",\n                width: \"100vw\",\n                boxSizing: \"border-box\",\n                margin: \"0\",\n                padding: \"20px\",\n\n                color: textColor,\n\n                display: \"flex\",\n                flexDirection: \"column\",\n                justifyContent: \"space-between\",\n                alignItems: \"center\",\n\n                background: bg,\n                transition: \"all 0.5s ease\",\n                fontFamily: \"Arial\"\n            }\n        },\n\n        stateEmoji() {\n            if (this.state === \"SLEEP\") return \"😴\";\n            if (this.state === \"CALM\") return \"😌\";\n            if (this.state === \"INFO\") return \"ℹ️\";\n            if (this.state === \"ALERT\") return \"🚨\";\n            return \"❓\";\n        },\n\n        centerStyle() {\n            if (this.state === \"CALM\") {\n                return { animation: \"pulse 3s infinite\" };\n            }\n            if (this.state === \"INFO\") {\n                return { animation: \"pulse 2s infinite\" };\n            }\n            if (this.state === \"ALERT\") {\n                return { animation: \"blink 1s infinite\" };\n            }\n            return {};\n        }\n    },\n\n    watch: {\n        msg(msg) {\n            if (!msg || !msg.payload) return;\n\n            let d = msg.payload;\n\n            let newState = d.state || this.state;\n\n            //delay INFO disappearance\n            if (newState === \"INFO\") {\n\n                this.state = \"INFO\";\n\n                clearTimeout(this.infoTimeout);\n\n                this.infoTimeout = setTimeout(() => {\n                    this.state = \"CALM\";\n                }, 4000); //satys calm for 4 seconds\n            }\n            else if (this.state !== \"INFO\") {\n                this.state = newState;\n            }\n\n            this.light = d.light ?? \"--\";\n            this.noise = d.noise ?? \"--\";\n            this.motion = d.motion ?? \"--\";\n            this.temperature = d.temperature ?? \"--\";\n        }\n    },\n\n    mounted() {\n        setInterval(() => {\n            this.time = new Date().toLocaleTimeString();\n        }, 1000);\n    }\n}\n</script>\n\n<style>\n    .topbar {\n        display: flex;\n        justify-content: space-between;\n        width: 100%;\n        font-size: 24px;\n    }\n\n    .center {\n        text-align: center;\n        font-size: 60px;\n    }\n\n    .bottom {\n        display: flex;\n        justify-content: space-around;\n        width: 100%;\n    }\n\n    .card {\n        background: rgba(255, 255, 255, 0.1);\n        padding: 15px;\n        border-radius: 10px;\n        font-size: 20px;\n    }\n\n    /* Animations */\n    @keyframes pulse {\n        0% {\n            transform: scale(1);\n        }\n\n        50% {\n            transform: scale(1.05);\n        }\n\n        100% {\n            transform: scale(1);\n        }\n    }\n\n    @keyframes blink {\n\n        0%,\n        100% {\n            opacity: 1;\n        }\n\n        50% {\n            opacity: 0.3;\n        }\n    }\n</style>",
+        "storeOutMessages": true,
+        "passthru": false,
+        "resendOnRefresh": true,
+        "templateScope": "local",
+        "className": "",
+        "x": 330,
+        "y": 320,
+        "wires": [
+            []
+        ]
+    },
+    {
+        "id": "58adbf541a13158b",
+        "type": "function",
+        "z": "2e5f925fb936ad03",
+        "name": "function 2 weather API",
+        "func": "msg.payload = {\n    temperature: msg.payload.current_weather.temperature\n};\n\nreturn msg;",
+        "outputs": 1,
+        "timeout": 0,
+        "noerr": 0,
+        "initialize": "",
+        "finalize": "",
+        "libs": [],
+        "x": 460,
+        "y": 420,
+        "wires": [
+            [
+                "41da49b721606edb"
+            ]
+        ]
+    },
+    {
+        "id": "ed1a68cf2a7ede8c",
+        "type": "http request",
+        "z": "2e5f925fb936ad03",
+        "name": "",
+        "method": "GET",
+        "ret": "obj",
+        "paytoqs": "ignore",
+        "url": "https://api.open-meteo.com/v1/forecast?latitude=62.6&longitude=29.7&current_weather=true",
+        "tls": "",
+        "persist": false,
+        "proxy": "",
+        "insecureHTTPParser": false,
+        "authType": "",
+        "senderr": false,
+        "headers": [],
+        "x": 330,
+        "y": 480,
+        "wires": [
+            [
+                "58adbf541a13158b"
+            ]
+        ]
+    },
+    {
+        "id": "598a49da755ae9cc",
+        "type": "inject",
+        "z": "2e5f925fb936ad03",
+        "name": "",
+        "props": [
+            {
+                "p": "payload"
+            },
+            {
+                "p": "topic",
+                "vt": "str"
+            }
+        ],
+        "repeat": "300",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "",
+        "payload": "",
+        "payloadType": "date",
+        "x": 110,
+        "y": 440,
+        "wires": [
+            [
+                "ed1a68cf2a7ede8c"
+            ]
+        ]
+    },
+    {
+        "id": "44544af202297ff7",
+        "type": "global-config",
+        "env": [],
+        "modules": {
+            "@flowfuse/node-red-dashboard": "1.30.2"
+        }
+    }
+]
