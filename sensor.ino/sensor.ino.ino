@@ -3,11 +3,14 @@
 #include <ArduinoJson.h>
 
 // WiFi
-const char* ssid = "Antoninternet";
-const char* password = "MataraX3!";
+const char* ssid = "ICTlab1";
+const char* password = "WIFI PASSWORD"; //Get from teacher
 
 // MQTT
-const char* mqtt_server = "192.168.68.105"; //Raspberry Pi IP
+const char* mqtt_server = "YOUR SERVER NAME"; //Server IP
+const char* mqtt_user = "mqttuser";
+const char* mqtt_password = "YOUR PASSWORD"; //get from teacher 
+
 
 WiFiClient espClient;
 PubSubClient client(espClient);
@@ -45,7 +48,7 @@ void reconnect() {
   while (!client.connected()) {
     Serial.println("Connecting to MQTT...");
 
-    if (client.connect("ESP32Client")) {
+    if (client.connect("ESP32Client", mqtt_user, mqtt_password)) {
       Serial.println("MQTT Connected!");
     } else {
       Serial.print("Failed, rc=");

@@ -220,3 +220,5 @@ __marimo__/
 # Streamlit
 .streamlit/secrets.toml
 cd7244cfbf0a852af047a0675c659b7523089d2d
+"package.json" 
+"package-lock.json" 
